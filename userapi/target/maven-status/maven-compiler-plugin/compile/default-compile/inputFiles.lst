@@ -1,0 +1,12 @@
+C:\Repo\userapi\src\main\java\com\example\userApi\controller\UserController.java
+C:\Repo\userapi\src\main\java\com\example\userApi\dto\UserRequest.java
+C:\Repo\userapi\src\main\java\com\example\userApi\dto\UserResponse.java
+C:\Repo\userapi\src\main\java\com\example\userApi\entity\User.java
+C:\Repo\userapi\src\main\java\com\example\userApi\exception\ApiError.java
+C:\Repo\userapi\src\main\java\com\example\userApi\exception\GlobalExceptionHandler.java
+C:\Repo\userapi\src\main\java\com\example\userApi\exception\UserAlreadyExistsException.java
+C:\Repo\userapi\src\main\java\com\example\userApi\mapper\UserMapper.java
+C:\Repo\userapi\src\main\java\com\example\userApi\repository\UserRepository.java
+C:\Repo\userapi\src\main\java\com\example\userApi\service\UserService.java
+C:\Repo\userapi\src\main\java\com\example\userApi\service\UserServiceImpl.java
+C:\Repo\userapi\src\main\java\com\example\userApi\UserapiApplication.java
